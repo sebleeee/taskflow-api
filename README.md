@@ -60,6 +60,7 @@ Run the fetch script:
 ```bash
 node week1/Lab/fetch-todos.js
 ```
+Alternatively, run `npm run fetch:todos`.
 
 ## Project Structure
 
