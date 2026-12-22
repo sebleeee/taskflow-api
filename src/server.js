@@ -28,6 +28,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`TaskFlow API is running on port ${PORT}`);
+  console.log(`TaskFlow API is running at http://localhost:${PORT}`);
 });
 
